@@ -1,0 +1,15 @@
+{
+  "name": "PAROLA",
+  "short_name": "PAROLA",
+  "description": "Leggi. Scopri. Impara.",
+  "lang": "it",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F7F4ED",
+  "theme_color": "#F7F4ED",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
